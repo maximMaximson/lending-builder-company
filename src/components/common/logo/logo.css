@@ -1,0 +1,17 @@
+@import "/src/utils/variables.css";
+@import "/src/utils/typography.css";
+
+.logo {
+  font-family: var(--font-bebas);
+  font-size: var(--fs-50);
+  line-height: var(--lh-130);
+  white-space: nowrap;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  font-weight: var(--fw-700);
+
+  .era {
+    color: var(--color-yellow);
+  }
+}

@@ -1,0 +1,357 @@
+.CompanyHistoryPage {
+    width: 100%;
+    max-width: 1460px;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    .companyHistoryHeader {
+        font-family: var(--font-bebas);
+        line-height: var(--lh-110);
+        font-size: var(--fs-70);
+        font-weight: var(--fw-700);
+        color: var(--color-black);
+        margin: 0;
+
+        .companyHistoryHeaderAccent {
+            color: var(--color-grey-dark);
+        }
+    }
+
+    .cardsContainer {
+        display: flex;
+        column-gap: 20px;
+        align-items: flex-start;
+
+        .estimateContainer {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            .estimateImg {
+                max-width: 437px;
+                height: 667px;
+            }
+        }
+
+        .infoContainer {
+            display: flex;
+            flex-direction: column;
+            row-gap: 20px;
+
+            .infoWrapper {
+                display: flex;
+                column-gap: 20px;
+            }
+
+            .yearOnMarket,
+            .housesQuantity {
+                width: 100%;
+                height: 175px;
+                border-radius: 30px;
+            }
+
+            .yearOnMarket {
+                background-color: var(--color-black);
+
+                .yearOnMarketHeader {
+                    margin: 34px 0 0 28px;
+                    font-family: var(--font-onest);
+                    font-size: var(--fs-60);
+                    font-weight: var(--fw-700);
+                    color: var(--color-yellow);
+                }
+
+                .yearOnMarketText {
+                    margin: 0 0 34px 28px;
+                    font-family: var(--font-onest);
+                    font-size: var(--fs-20);
+                    color: var(--color-white);
+                }
+            }
+
+            .housesQuantity {
+                border: 2px solid var(--color-black);
+
+                .housesQuantityHeader {
+                    margin: 34px 0 0 28px;
+                    font-family: var(--font-onest);
+                    font-size: var(--fs-60);
+                    font-weight: var(--fw-700);
+                }
+
+                .housesQuantityText {
+                    margin: 0 0 34px 28px;
+                    font-family: var(--font-onest);
+                    font-size: var(--fs-20);
+                }
+            }
+
+            .completedHouses {
+                width: 100%;
+                height: 289px;
+                background-image: url("/src/assets/images/png/familly.png");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                border-radius: 30px;
+                display: flex;
+
+                .completedHousesWrapper {
+                    display: flex;
+                    gap: 10px;
+                    padding: 31px 0 0 28px;
+
+                    .completedHousesHeader {
+                        font-family: var(--font-onest);
+                        font-size: var(--fs-70);
+                        font-weight: var(--fw-700);
+                        color: var(--color-yellow);
+                        margin: 0;
+                    }
+
+                    .completedHousesText {
+                        font-family: var(--font-onest);
+                        font-size: var(--fs-20);
+                        color: var(--color-white);
+                        white-space: pre-line;
+                        align-self: center;
+                        margin: 0;
+                    }
+                }
+            }
+
+            .founderWrapper {
+                display: flex;
+                column-gap: 15px;
+                align-items: flex-start;
+
+                .founderImg {
+                    width: 260px;
+                    height: 260px;
+                    flex: 0 0 auto;
+                    border-radius: 30px;
+                    overflow: hidden;
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        object-position: center;
+                    }
+                }
+
+                .founderTextWrapper {
+                    align-self: stretch;
+                    background-color: var(--color-grey);
+                    border-radius: 30px;
+                    flex: 1;
+                    min-height: 260px;
+                }
+
+                .founderTextBlock {
+                    display: flex;
+                    flex-direction: column;
+                    row-gap: 20px;
+                    margin: 31px 28px;
+
+                    .founderInfo {
+                        font-family: var(--font-onest);
+                        font-size: var(--fs-20);
+                        margin: 0;
+                    }
+
+                    .founderTitul {
+                        font-family: var(--font-onest);
+                        font-size: var(--fs-20);
+                        font-weight: var(--fw-700);
+                        margin: 0;
+
+                        .founderName {
+                            color: var(--color-blue);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 1200px) {
+    .CompanyHistoryPage {
+        gap: 40px;
+
+        .companyHistoryHeader {
+            font-size: 60px;
+        }
+
+        .cardsContainer {
+            column-gap: 16px;
+
+            .estimateContainer {
+                align-self: center;
+            }
+        }
+
+        .yearOnMarket,
+        .housesQuantity {
+            height: 160px;
+        }
+
+        .yearOnMarketHeader,
+        .housesQuantityHeader {
+            font-size: 52px;
+            margin-top: 28px;
+        }
+
+        .yearOnMarketText,
+        .housesQuantityText {
+            font-size: 18px;
+            margin-bottom: 28px;
+        }
+
+        .completedHouses {
+            height: 260px;
+
+            .completedHousesHeader {
+                font-size: 62px;
+            }
+
+            .completedHousesText {
+                font-size: 18px;
+            }
+        }
+
+        .founderImg {
+            width: 240px;
+            height: 240px;
+            border-radius: 28px;
+        }
+
+        .founderTextWrapper {
+            min-height: 240px;
+        }
+
+        .founderTextBlock {
+            margin: 28px 24px;
+        }
+
+        .founderInfo,
+        .founderTitul {
+            font-size: 18px;
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .CompanyHistoryPage {
+        gap: 35px;
+
+        .companyHistoryHeader {
+            font-size: 52px;
+        }
+
+        .yearOnMarket,
+        .housesQuantity {
+            height: 150px;
+        }
+
+        .yearOnMarketHeader,
+        .housesQuantityHeader {
+            font-size: 46px;
+        }
+
+        .completedHouses {
+            height: 240px;
+
+            .completedHousesHeader {
+                font-size: 56px;
+            }
+        }
+
+        .founderWrapper {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .founderImg {
+            width: 220px;
+            height: 220px;
+            align-self: center;
+        }
+
+        .founderTextWrapper {
+            min-height: 220px;
+        }
+    }
+}
+
+@media (max-width: 900px) {
+    .CompanyHistoryPage {
+        gap: 30px;
+
+        .companyHistoryHeader {
+            font-size: 42px;
+        }
+
+        .cardsContainer {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .founderWrapper {
+            flex-direction: column;
+            row-gap: 16px;
+        }
+
+        .founderImg {
+            width: 100%;
+            height: 260px;
+        }
+
+        .founderTextWrapper {
+            min-height: auto;
+        }
+
+        .founderTextBlock {
+            margin: 28px 24px;
+        }
+
+        .founderInfo,
+        .founderTitul {
+            font-size: 18px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .CompanyHistoryPage {
+        gap: 25px;
+
+        .estimateImg {
+            width: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            border-radius: 30px;
+        }
+
+        .companyHistoryHeader {
+            font-size: 32px;
+        }
+
+        .founderImg {
+            height: 220px;
+        }
+
+        .founderTextBlock {
+            margin: 24px 20px;
+        }
+
+        .founderInfo,
+        .founderTitul {
+            font-size: 16px;
+        }
+    }
+}

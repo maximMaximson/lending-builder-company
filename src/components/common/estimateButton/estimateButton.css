@@ -1,0 +1,21 @@
+.estimateButton {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-yellow);
+    font-family: var(--font-onest);
+    line-height: var(--lh-130);
+    font-size: var(--fs-20);
+    font-weight: var(--fw-500);
+    color: var(--color-black);
+    white-space: nowrap;
+    letter-spacing: 0;
+    max-height: 60px;
+    align-items: center;
+    border-radius: 50000px;
+    padding: 10px 10px 10px 20px;
+
+    .estimateButtonIcon {
+        width: 40px;
+        height: 40px;
+    }
+}

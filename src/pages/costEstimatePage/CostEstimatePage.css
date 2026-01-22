@@ -1,0 +1,222 @@
+.CostEstimatePage {
+    background-image: url("/src/assets/images/png/houseBg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    max-width: 1460px;
+    border-radius: 30px;
+
+    margin-bottom: 120px;
+    padding: 0;
+}
+
+.costEstimateContent {
+    width: 100%;
+    max-width: 724px;
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+
+    margin: 0;
+    padding: 136px 40px 136px 40px;
+}
+
+.estimateHeader {
+    font-family: var(--font-bebas);
+    line-height: var(--lh-100);
+    font-size: var(--fs-80);
+    font-weight: var(--fw-700);
+    color: var(--color-black);
+    margin: 0;
+}
+
+.estimateHeaderAccent {
+    color: var(--color-blue);
+}
+
+.shortInfo {
+    margin: 0;
+    font-family: var(--font-onest);
+    line-height: var(--lh-120);
+    font-size: var(--fs-24);
+    font-weight: var(--fw-500);
+    color: var(--color-black);
+}
+
+.estimateWrapper {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.estimateBtn {
+    max-width: 373px;
+    width: 100%;
+}
+
+.estimateTextWrapper {
+    display: flex;
+    column-gap: 10px;
+}
+
+.estimateText {
+    margin: 0;
+    font-family: var(--font-onest);
+    line-height: var(--lh-130);
+    font-size: var(--fs-20);
+    font-weight: var(--fw-500);
+    color: var(--color-black);
+}
+
+@media (min-width: 1440px) {
+
+    .costEstimateContent {
+        padding: 160px 50px 160px 50px;
+        row-gap: 45px;
+    }
+
+    .estimateHeader {
+        font-size: 90px;
+    }
+
+    .shortInfo {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .costEstimateContent {
+        padding: 130px 40px 130px 40px;
+        row-gap: 38px;
+    }
+
+    .estimateHeader {
+        font-size: 72px;
+    }
+
+    .shortInfo {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .costEstimateContent {
+        padding: 110px 32px 110px 32px;
+        row-gap: 32px;
+    }
+
+    .estimateHeader {
+        font-size: 60px;
+    }
+
+    .shortInfo {
+        font-size: 20px;
+    }
+
+    .estimateBtn {
+        max-width: 320px;
+    }
+
+    .estimateText {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .CostEstimatePage {
+        border-radius: 24px;
+    }
+
+    .costEstimateContent {
+        padding: 100px 24px 100px 24px;
+        row-gap: 28px;
+    }
+
+    .estimateHeader {
+        font-size: 48px;
+        line-height: 1.05;
+    }
+
+    .shortInfo {
+        font-size: 18px;
+    }
+
+    .estimateBtn {
+        max-width: 300px;
+    }
+
+    .estimateText {
+        font-size: 16px;
+    }
+
+    @media (max-width: 480px) {
+        .estimateBtn {
+            font-size: var(--fs-14);
+
+            .estimateButtonIcon {
+                width: 26px;
+                height: 26px;
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .CostEstimatePage {
+        margin-bottom: 60px;
+        border-radius: 22px;
+    }
+
+    .costEstimateContent {
+        padding: 90px 18px 90px 18px;
+        row-gap: 22px;
+    }
+
+    .estimateHeader {
+        font-size: 36px;
+        line-height: 1.1;
+    }
+
+    .shortInfo {
+        font-size: 14px;
+    }
+
+    .estimateBtn {
+        max-width: 280px;
+    }
+
+    .estimateText {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 320px) {
+    .CostEstimatePage {
+        margin-top: 130px;
+        border-radius: 20px;
+    }
+
+    .costEstimateContent {
+        padding: 80px 14px 80px 14px;
+        row-gap: 18px;
+    }
+
+    .estimateHeader {
+        font-size: 30px;
+    }
+
+    .shortInfo {
+        font-size: 12px;
+    }
+
+    .estimateBtn {
+        max-width: 260px;
+    }
+
+    .estimateText {
+        font-size: 12px;
+    }
+}

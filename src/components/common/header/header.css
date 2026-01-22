@@ -1,0 +1,76 @@
+@import "/src/utils/variables.css";
+@import "/src/utils/typography.css";
+
+.header {
+  .headerWrapper {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+
+    @media (max-width: 1545px) {
+        margin-bottom: 20px;
+    }
+
+    font-family: var(--font-onest);
+    line-height: var(--lh-130);
+    font-size: var(--fs-20);
+    font-weight: var(--fw-500);
+    white-space: normal;
+
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+
+      a {
+        color: var(--color-black);
+        text-decoration: none;
+        margin: 10px;
+      }
+    }
+  }
+}
+
+.logo {
+  font-family: var(--font-bebas);
+  font-size: var(--fs-50);
+  line-height: var(--lh-130);
+  white-space: nowrap;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  font-weight: var(--fw-700);
+
+  .era {
+    color: var(--color-yellow);
+  }
+}
+
+.contact {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+
+  .info {
+    display: flex;
+    margin: 10px;
+
+    .telephone {
+      white-space: nowrap;
+      font-family: var(--font-onest);
+      line-height: var(--lh-130);
+      font-size: var(--fs-20);
+      font-weight: var(--fw-700);
+    }
+  }
+
+  .contactButton {
+    background-color: var(--color-blue);
+    padding: 10px 20px;
+    border-radius: 50000px;
+  }
+}

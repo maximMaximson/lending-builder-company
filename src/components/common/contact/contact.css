@@ -1,0 +1,28 @@
+.contact {
+    display: flex;
+    align-items: start;
+    gap: 30px;
+
+    .info {
+        display: flex;
+        margin: 10px;
+
+        .phoneLogo {
+
+        }
+
+        .telephone {
+            white-space: nowrap;
+            font-family: var(--font-onest);
+            line-height: var(--lh-130);
+            font-size: var(--fs-20);
+            font-weight: var(--fw-700);
+        }
+    }
+
+    .contactButton {
+        background-color: var(--color-blue);
+        padding: 10px 20px;
+        border-radius: 50000px;
+    }
+}

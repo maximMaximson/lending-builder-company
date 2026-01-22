@@ -1,0 +1,22 @@
+:root {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-onest: "Onest", sans-serif;
+
+  --fs-80: 80px;
+  --fs-70: 70px;
+  --fs-60: 60px;
+  --fs-48: 48px;
+  --fs-24: 24px;
+  --fs-20: 20px;
+  --fs-50: 50px;
+  --fs-20: 20px;
+  --fs-14: 14px;
+
+  --lh-100: 100%;
+  --lh-110: 110%;
+  --lh-120: 120%;
+  --lh-130: 130%;
+
+  --fw-500: 500;
+  --fw-700: 700;
+}
